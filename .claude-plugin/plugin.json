@@ -1,7 +1,7 @@
 {
   "name": "atomcast",
   "description": "Give visual + voice feedback to Claude Code. Browse a website, point with your cursor, talk about what's wrong — Claude sees the screen, hears your words, and fixes the issues.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Shiva Kakkar"
   },

@@ -128,20 +128,18 @@ Claude: ## Finding 1: Card title truncation
 ## Plugin structure
 
 ```
-atomcast/                          # Marketplace root
+atomcast/                          # Marketplace + Plugin root (same directory)
   .claude-plugin/
     marketplace.json               # Marketplace metadata
-  atomcast/                        # Plugin directory
-    .claude-plugin/
-      plugin.json                  # Plugin metadata + command definitions
-    commands/
-      start.md                     # /atomcast:start command
-      stop.md                      # /atomcast:stop command
-      review.md                    # /atomcast:review command
-    scripts/
-      atomcast-session.sh          # Background coordinator (screen + voice + cursor)
-      overlay-cursor.sh            # Red dot cursor overlay via ImageMagick
-      generate-review.sh           # REVIEW.md summary generator
+    plugin.json                    # Plugin metadata + command definitions
+  commands/
+    start.md                       # /atomcast:start command
+    stop.md                        # /atomcast:stop command
+    review.md                      # /atomcast:review command
+  scripts/
+    atomcast-session.sh            # Background coordinator (screen + voice + cursor)
+    overlay-cursor.sh              # Red dot cursor overlay via ImageMagick
+    generate-review.sh             # REVIEW.md summary generator
 ```
 
 ## License
