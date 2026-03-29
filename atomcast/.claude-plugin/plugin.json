@@ -1,0 +1,22 @@
+{
+  "name": "atomcast",
+  "description": "Give visual + voice feedback to Claude Code. Browse a website, point with your cursor, talk about what's wrong — Claude sees the screen, hears your words, and fixes the issues.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Shiva Kakkar"
+  },
+  "commands": [
+    {
+      "name": "start",
+      "description": "Start an atomcast feedback session — captures screen + voice + cursor position"
+    },
+    {
+      "name": "stop",
+      "description": "Stop the active atomcast session and generate review artifacts"
+    },
+    {
+      "name": "review",
+      "description": "Review a completed atomcast session — reads frames + transcript, correlates feedback, suggests fixes"
+    }
+  ]
+}
