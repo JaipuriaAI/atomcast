@@ -24,54 +24,55 @@ brew install yap cliclick imagemagick
 
 ## Installation
 
-### 1. Add the marketplace to Claude Code settings
+### 1. Add the marketplace
 
-Open your Claude Code settings file:
+In Claude Code, run:
 
-```bash
-# macOS / Linux
-code ~/.claude/settings.json
-# or edit directly
-nano ~/.claude/settings.json
+```
+/plugin marketplace add JaipuriaAI/atomcast
 ```
 
-Add the `atomcast` marketplace URL to `extraKnownMarketplaces`:
+Or manually add to `~/.claude/settings.json`:
 
 ```json
 {
-  "extraKnownMarketplaces": [
-    "https://github.com/JaipuriaAI/atomcast"
-  ]
+  "extraKnownMarketplaces": {
+    "atomcast": {
+      "source": {
+        "source": "github",
+        "repo": "JaipuriaAI/atomcast"
+      }
+    }
+  }
 }
 ```
 
-If you already have other marketplaces listed, just append this URL to the array.
-
 ### 2. Install the plugin
 
-Open Claude Code and run:
-
 ```
-/install-plugin atomcast
-```
-
-Or install via the CLI:
-
-```bash
-claude install-plugin atomcast
+/plugin install atomcast@atomcast
 ```
 
 ### 3. Restart Claude Code
 
-Start a new Claude Code session. The `/atomcast:start`, `/atomcast:stop`, and `/atomcast:review` commands should now be available.
+Start a new session. The `/atomcast:start`, `/atomcast:stop`, and `/atomcast:review` commands will be available.
 
 ### 4. Grant permissions (first time only)
 
-On first use, macOS will ask for:
+On first use, macOS will prompt for:
 - **Microphone access** for your terminal app (Terminal / iTerm / Warp) — needed for voice capture via `yap`
 - **Screen Recording access** for your terminal app — needed for `screencapture`
 
-Go to **System Settings > Privacy & Security** to grant these if prompted.
+Go to **System Settings > Privacy & Security** to grant these.
+
+### Updating
+
+After the marketplace is registered, reinstall to pick up new versions:
+
+```
+/plugin uninstall atomcast@atomcast
+/plugin install atomcast@atomcast
+```
 
 ## Commands
 
